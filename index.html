@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Mechanoid Underground</title>
+<style>
+[hidden]{display:none!important}
+body{margin:0;background:#0b0e11;color:#cde;font:14px/1.5 system-ui,sans-serif}
+#ui{padding:16px;max-width:1040px;margin:auto}
+#eu{width:min(100%,648px);cursor:pointer;display:block}
+#rg{display:flex;gap:8px;flex-wrap:wrap}#rg canvas{width:min(100%,490px);cursor:crosshair}
+#game{position:fixed;inset:0}
+#ov{position:fixed;inset:0;pointer-events:none}
+#dmg{position:absolute;inset:0;box-shadow:inset 0 0 180px 70px #e00;opacity:0}
+#mm{position:absolute;right:12px;top:12px;border:1px solid #9fe;opacity:.9}
+#hud{position:absolute;left:12px;bottom:12px;white-space:pre;font:14px monospace;color:#9fe;text-shadow:0 0 3px #000}
+#hud::before{content:'+';position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font-size:22px}
+</style>
+<div id=ui></div><canvas id=game hidden></canvas><div id=ov hidden><div id=dmg></div><canvas id=mm width=180 height=180></canvas><div id=hud></div></div>
+<script type=importmap>{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type=module src=src/main.js></script>
